@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: MetaTrail
+## Notes: Track pet farms on maps and visible enemies, count your kills and estimate XP to level.
+## OptionalDeps: Questie
+## SavedVariablesPerCharacter: MetaTrailDB
+
+MetaTrail.lua
+PetCatalog.lua
+PetFarms.lua
